@@ -340,12 +340,14 @@ end
 
 \twosided[pc] % we want pages to keep using inner and outer margins instead of right and left (p) and we want to swap column order between left and right pages (c)
 
-\newcommand{\twocoltext}[2]{
-	\begin{paracol}{2}
-#1
-	\switchcolumn
-#2
-	\end{paracol}
+\newcommand{\twocoltext}[3][0.5]{
+	\columnratio{#1}%
+	\begin{paracol}{2}%
+#2%
+	\switchcolumn%
+#3%
+	\end{paracol}%
+	\columnratio{0.5}%
 }
 
 %% Macro to print an itemized list on two columns (psalm, canticle, etc) from a tex file

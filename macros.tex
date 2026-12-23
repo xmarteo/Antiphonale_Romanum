@@ -42,10 +42,10 @@
 
 %% Macro to print versicles
 \newcommand{\versiculus}[4]{
-	\twocoltext{
+	\twocoltext[0.55]{
 		\vv #1 \\ \rr #2
 	}{
-		\vv #3 \\ \rr #4
+		\translation{\vvtrans #3 \rrtrans #4}
 	}
 }
 
@@ -85,7 +85,7 @@
 	%% #1 : oration text, with \psstar and \pscross for the flexes and mediants
 	\needspace{3\baselineskip} % To avoid orphaning the title
 	{\centering\textcolor{gregoriocolor}{Oraison}\par}
-	\twocoltext{\rdrop #1}{\rdrop #2}
+	\twocoltext[0.55]{\rdrop #1}{\translation{#2}}
 }
 
 %%%%%%%%%%%%%%% COMMON RUBRICS %%%%%%%%%%%%%%%
